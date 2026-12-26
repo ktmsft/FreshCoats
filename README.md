@@ -54,7 +54,7 @@ Two things I learned the hard way:
 
 ## Fork it
 
-Go for it! You can change it, use parts of it and publish your own version, as long as you credit Fresh Coats by bitofmoss. Please don't re-upload it unchanged to other sites or sell it. The full version is in [LICENSE.txt](LICENSE.txt).
+Go for it! You can change it, use parts of it and publish your own version. Credit is appreciated, not required. Please don't re-upload it unchanged to other sites or sell it. The full version is in [LICENSE.txt](LICENSE.txt).
 
 ## Credits
 

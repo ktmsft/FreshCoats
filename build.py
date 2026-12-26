@@ -13,7 +13,7 @@ from xml.sax.saxutils import escape
 ROOT = Path(__file__).resolve().parent
 COATS = json.loads((ROOT / 'coats.json').read_text(encoding='utf-8'))
 VERSION = COATS['version']
-AUTHOR = 'bitofmoss'  # forking? put your name here and keep the credit, like "You, based on Fresh Coats by bitofmoss"
+AUTHOR = 'bitofmoss'  # forking? put your name here
 HORSE = 'a_c_horse_'
 
 INSTALL_XML = '''<!-- Fresh Coats by bitofmoss. See LICENSE.txt -->

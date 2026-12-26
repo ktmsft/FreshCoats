@@ -46,4 +46,4 @@ Delete `lml\Fresh Coats`.
 - Lenny: Lenny's Mod Loader
 - Bigger Horses (Nexus 829): horse sizes in the optional file
 
-You can change or fork this with credit, see `LICENSE.txt`.
+You can change or fork this, credit is appreciated but not required. See `LICENSE.txt`.

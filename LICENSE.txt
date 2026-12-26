@@ -2,7 +2,7 @@ Fresh Coats for Red Dead Redemption 2
 Copyright (c) 2026 bitofmoss
 https://www.nexusmods.com/reddeadredemption2/mods/12384
 
-YOU CAN, with credit
+YOU CAN
 - Fork it and keep your own version going, even if I stop
 - Change it, fix it, add to it
 - Use any part of it in your own mods
@@ -15,10 +15,10 @@ PLEASE DON'T
   are fine)
 - Sell it, or put it or anything made with it behind a paywall
 
-HOW TO CREDIT
-Put this somewhere people will see it, like your mod page or README:
-"Based on Fresh Coats by bitofmoss" with the link above.
-Say what you changed, and keep this file with your copy.
+CREDIT
+Appreciated, not required. If you want to, "Based on Fresh Coats by
+bitofmoss" with the link above is plenty.
+Please do keep the credits for other people's work.
 
 WHAT THIS DOESN'T COVER
 The coats, textures and game data belong to Rockstar Games. I can only
