@@ -42,6 +42,9 @@ def read_list(data, model):
     text = path.read_text(encoding='utf-8-sig')
     # CodeX writes names it doesn't know as Abcdefg_0x12345678, the game wants 0x12345678
     text = re.sub(r'\b[A-Za-z0-9]+_(0x[0-9A-F]{8})\b', r'\1', text)
+    odd = re.search(r'\w+_0x[0-9A-Fa-f]+', text)
+    if odd:
+        raise SystemExit(f'{path}: {odd.group()} is not a name the game knows')
     m = re.search(r'<outfits itemType="MetaPedOutfit">\n(.*?)\n *</outfits>', text, re.S)
     if not m:
         raise SystemExit(f'No coats found in {path}')
@@ -89,7 +92,7 @@ def parts(coat):
 # ---- CHANGING COATS ----
 
 def no_preload(coat):
-    """Rockstar only preloads the first coat on a list, so added ones don't either."""
+    """Rockstar only preloads the first few coats on a list, so added ones don't either."""
     return re.sub(r'(<(?:priorityLoad|preStream) value=")True(" />)', r'\1False\2', coat)
 
 
@@ -129,6 +132,8 @@ def build_animal(data, animal, main_dir, specials_dir):
     not_normal = {s['name'] for s in specials} | set(animal.get('skip', []))
     seen = {look(c) for c in vanilla}
     fewest = min(len(parts(c)) for c in vanilla)
+    if fewest == 0:
+        raise SystemExit(f'{folder}: a vanilla coat has no body parts, so the crash check below would miss bad coats')
 
     # vanilla coats first so every number stays the same, Online after
     added = []
@@ -139,7 +144,7 @@ def build_animal(data, animal, main_dir, specials_dir):
             # fewer parts usually means a carcass or ghost, and one of those crashed the game
             print(f'  {folder}: left out {coat_name(coat)}, it has fewer parts than any vanilla coat')
             continue
-        added.append(coat)
+        added.append(no_preload(coat))
     coats = vanilla + added
     if added:
         write_part(main_dir / folder, f'Fresh Coats - {folder}', {model: before + '\n'.join(coats) + after})
@@ -176,12 +181,17 @@ def build_horses(data, main_dir):
     return lists, rows
 
 
-def build_bigger_horses(horses, out):
+def build_bigger_horses(horses, rows, out):
     """Same horse lists with Bigger Horses' sizes on every coat."""
+    count = {model: vanilla + len(added) for model, vanilla, added in rows}
     for folder, sizes in COATS['biggerHorses'].items():
-        write_part(out / folder, f'Fresh Coats - {folder}', {
-            HORSE + h: re.sub(r'<scale value="[^"]+" />', f'<scale value="{size}" />', horses[HORSE + h])
-            for h, size in sizes.items()})
+        lists = {}
+        for host, size in sizes.items():
+            text, resized = re.subn(r'<scale value="[^"]+" />', f'<scale value="{size}" />', horses[HORSE + host])
+            if resized != count[HORSE + host]:
+                raise SystemExit(f'{host}: {count[HORSE + host]} coats but {resized} sizes, so some would stay small')
+            lists[HORSE + host] = text
+        write_part(out / folder, f'Fresh Coats - {folder}', lists)
 
 
 # ---- COAT NUMBERS ----
@@ -235,7 +245,7 @@ def main():
 
     animals = [build_animal(args.data, a, main_dir, mod / 'Optional' / 'Specials') for a in COATS['animals']]
     lists, horses = build_horses(args.data, main_dir)
-    build_bigger_horses(lists, bigger)
+    build_bigger_horses(lists, horses, bigger)
 
     table = coat_numbers(animals, horses)
     write(ROOT / 'COAT-NUMBERS.md', table)

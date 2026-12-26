@@ -31,7 +31,10 @@ var files = new Rpf8FileManager(game);
 files.InitFileTypes();
 
 var wanted = models.ToDictionary(m => JenkHash.GenHash(m), m => m);
-var found = new HashSet<string>();
+// clear old lists, so a missing one can't slip by
+foreach (var model in models) File.Delete(Path.Combine(outDir, model + ".xml"));
+
+var found = new Dictionary<string, (string Archive, string Xml)>();
 foreach (var archive in archives)
 {
     var path = Path.Combine(gameDir, archive);
@@ -44,13 +47,16 @@ foreach (var archive in archives)
     {
         if (entry is not Rpf8FileEntry file || file.FileExtId.ToString() != "ymt") continue;
         if (!wanted.TryGetValue(Convert.ToUInt32(file.FileHash.Hex.Replace("0x", ""), 16), out var model)) continue;
-        File.WriteAllText(Path.Combine(outDir, model + ".xml"), ToXml(file, Extract(file, path)));
-        found.Add(model);
+        var xml = ToXml(file, Extract(file, path));
+        if (found.TryGetValue(model, out var last) && last.Archive == archive && last.Xml != xml)
+            Console.WriteLine($"Heads up: {archive} has two different {model} lists, using {file.Path}");
+        File.WriteAllText(Path.Combine(outDir, model + ".xml"), xml);
+        found[model] = (archive, xml);
     }
     Console.WriteLine($"Checked {archive}");
 }
 
-var missing = models.Where(m => !found.Contains(m)).ToList();
+var missing = models.Where(m => !found.ContainsKey(m)).ToList();
 Console.WriteLine($"Got {found.Count} of {models.Count} coat lists");
 foreach (var m in missing) Console.WriteLine($"Missing: {m}");
 return missing.Count == 0 ? 0 : 1;
