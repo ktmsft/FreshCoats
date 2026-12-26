@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- CodeXDir = your own CodeX folder, it's not included here -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <Target Name="CheckCodeX" BeforeTargets="ResolveAssemblyReferences">
+    <Error Condition="!Exists('$(CodeXDir)\CodeX.Core.dll')" Text="CodeX not found. Add -p:CodeXDir=&quot;C:\path\to\CodeX&quot;" />
+  </Target>
+  <ItemGroup>
+    <Reference Include="$(CodeXDir)\CodeX.Core.dll" />
+    <Reference Include="$(CodeXDir)\CodeX.Games.RDR2.dll" />
+    <None Include="$(CodeXDir)\*.dll" CopyToOutputDirectory="PreserveNewest" Visible="false" />
+    <None Include="names.txt" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

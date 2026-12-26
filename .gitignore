@@ -1,0 +1,8 @@
+# made from your own game, please don't commit these
+game-data/
+dist/
+
+extract/bin/
+extract/obj/
+extract/out/
+__pycache__/

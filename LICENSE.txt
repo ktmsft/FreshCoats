@@ -1,0 +1,30 @@
+Fresh Coats for Red Dead Redemption 2
+Copyright (c) 2026 bitofmoss
+https://www.nexusmods.com/reddeadredemption2/mods/12384
+
+YOU CAN, with credit
+- Fork it and keep your own version going, even if I stop
+- Change it, fix it, add to it
+- Use any part of it in your own mods
+- Convert it for other games
+- Use AI tools on it, or train on it
+- Earn Nexus donation points with a mod that uses it
+
+PLEASE DON'T
+- Re-upload it unchanged to other sites (forks and copies on GitHub
+  are fine)
+- Sell it, or put it or anything made with it behind a paywall
+
+HOW TO CREDIT
+Put this somewhere people will see it, like your mod page or README:
+"Based on Fresh Coats by bitofmoss" with the link above.
+Say what you changed, and keep this file with your copy.
+
+WHAT THIS DOESN'T COVER
+The coats, textures and game data belong to Rockstar Games. I can only
+give permission for my own work: the scripts, the coat setup and the
+docs. Other people's tools and mods have their own rules.
+
+NO WARRANTY
+It comes as is. I'm not responsible if something breaks, so back up
+your saves.

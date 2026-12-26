@@ -1,0 +1,143 @@
+{
+  "version": "1.1.1",
+
+  "animals": [
+    { "folder": "Alligator", "model": "a_c_alligator_01", "online": "mp_a_c_alligator_01", "fewerPartsOk": true,
+      "specials": [
+        { "name": "0xCE455651", "look": "glowing eyes", "fill": true }
+      ] },
+    { "folder": "Bear", "model": "a_c_bear_01", "online": "mp_a_c_bear_01",
+      "specials": [
+        { "name": "0x35334391", "look": "wounded" }
+      ] },
+    { "folder": "Beaver", "model": "a_c_beaver_01", "online": "mp_a_c_beaver_01" },
+    { "folder": "Bighorn Ram", "model": "a_c_bighornram_01", "online": "mp_a_c_bighornram_01",
+      "specials": [
+        { "name": "0xA5CD1A52", "look": "wounded" }
+      ] },
+    { "folder": "Boar", "model": "a_c_boar_01", "online": "mp_a_c_boar_01",
+      "specials": [
+        { "name": "0x35334391", "look": "wounded" },
+        { "name": "0x2E735607", "look": "spirit" }
+      ] },
+    { "folder": "Buck", "model": "a_c_buck_01", "online": "mp_a_c_buck_01",
+      "specials": [
+        { "name": "0x24627DF4", "look": "carcass" },
+        { "name": "0x52BD0FE1", "look": "spirit" }
+      ] },
+    { "folder": "Bison", "model": "a_c_buffalo_01", "online": "mp_a_c_buffalo_01",
+      "specials": [
+        { "name": "0x24627DF4", "look": "carcass" }
+      ] },
+    { "folder": "Chicken", "model": "a_c_chicken_01", "online": "mp_a_c_chicken_01",
+      "specials": [
+        { "name": "0x24627DF4", "look": "carcass" },
+        { "name": "0xE5A10072", "look": "bloody" }
+      ] },
+    { "folder": "Cougar", "model": "a_c_cougar_01", "online": "mp_a_c_cougar_01",
+      "specials": [
+        { "name": "0xE60A0BFA", "look": "glowing eyes", "fill": true }
+      ] },
+    { "folder": "Coyote", "model": "a_c_coyote_01", "online": "mp_a_c_coyote_01",
+      "specials": [
+        { "name": "0x1B640241", "look": "glowing eyes", "fill": true }
+      ] },
+    { "folder": "Deer", "model": "a_c_deer_01", "online": "mp_a_c_deer_01",
+      "specials": [
+        { "name": "0x24627DF4", "look": "carcass" }
+      ] },
+    { "folder": "American Foxhound", "model": "a_c_dogamericanfoxhound_01", "online": "mp_a_c_dogamericanfoxhound_01", "skip": ["0xE5A10072"],
+      "specials": [
+        { "name": "0x24627DF4", "look": "carcass" }
+      ] },
+    { "folder": "Elk", "model": "a_c_elk_01", "online": "mp_a_c_elk_01",
+      "specials": [
+        { "name": "0x24627DF4", "look": "carcass" }
+      ] },
+    { "folder": "Fox", "model": "a_c_fox_01", "online": "mp_a_c_fox_01",
+      "specials": [
+        { "name": "0x64E86A58", "look": "glowing eyes", "fill": true }
+      ] },
+    { "folder": "Moose", "model": "a_c_moose_01", "online": "mp_a_c_moose_01",
+      "specials": [
+        { "name": "0x24627DF4", "look": "carcass" }
+      ] },
+    { "folder": "Owl", "model": "a_c_owl_01", "online": "mp_a_c_owl_01",
+      "specials": [
+        { "name": "0x24627DF4", "look": "carcass" }
+      ] },
+    { "folder": "Panther", "model": "a_c_panther_01", "online": "mp_a_c_panther_01",
+      "specials": [
+        { "name": "0x372ACC07", "look": "glowing eyes", "fill": true }
+      ] },
+    { "folder": "Possum", "model": "a_c_possum_01", "online": "mp_a_c_possum_01",
+      "specials": [
+        { "name": "0x88E9615E", "look": "spirit" }
+      ] },
+    { "folder": "Pronghorn", "model": "a_c_pronghorn_01", "online": "mp_a_c_pronghorn_01",
+      "specials": [
+        { "name": "0x24627DF4", "look": "carcass" }
+      ] },
+    { "folder": "Rabbit", "model": "a_c_rabbit_01", "online": "mp_a_c_rabbit_01",
+      "specials": [
+        { "name": "0x1182FAEE", "look": "spirit" }
+      ] },
+    { "folder": "Sheep", "model": "a_c_sheep_01", "online": "mp_a_c_sheep_01",
+      "specials": [
+        { "name": "0x24627DF4", "look": "carcass" }
+      ] },
+    { "folder": "Wolf", "model": "a_c_wolf", "online": "mp_a_c_wolf_01",
+      "specials": [
+        { "name": "0x629774EC", "look": "glowing eyes" },
+        { "name": "0xA5CD1A52", "look": "wounded" }
+      ] }
+  ],
+
+  "horses": {
+    "shire_darkbay": ["breton_sealbrown", "breton_grullodun"],
+    "shire_lightgrey": ["breton_sorrel"],
+    "ardennes_strawberryroan": ["breton_mealydapplebay", "breton_redroan"],
+    "suffolkpunch_redchestnut": ["breton_steelgrey"],
+    "turkoman_silver": ["criollo_baybrindle", "criollo_blueroanovero", "turkoman_grey"],
+    "turkoman_gold": ["criollo_bayframeovero", "criollo_dun", "criollo_sorrelovero"],
+    "missourifoxtrotter_silverdapplepinto": ["criollo_marblesabino", "missourifoxtrotter_blacktovero", "missourifoxtrotter_blueroan"],
+    "missourifoxtrotter_amberchampagne": ["missourifoxtrotter_buckskinbrindle", "missourifoxtrotter_sablechampagne", "missourifoxtrotter_dapplegrey"],
+    "dutchwarmblood_sootybuckskin": ["kladruber_black"],
+    "dutchwarmblood_chocolateroan": ["kladruber_cremello"],
+    "dutchwarmblood_sealbrown": ["kladruber_white"],
+    "andalusian_perlino": ["kladruber_dapplerosegrey", "kladruber_grey"],
+    "andalusian_darkbay": ["kladruber_silver"],
+    "mustang_tigerstripedbay": ["gypsycob_piebald", "gypsycob_splashedpiebald", "mustang_blackovero"],
+    "mustang_grullodun": ["gypsycob_skewbald", "mustang_buckskin"],
+    "mustang_wildbay": ["gypsycob_splashedbay", "gypsycob_whiteblagdon", "mustang_reddunovero"],
+    "mustang_goldendun": ["gypsycob_palominoblagdon", "mustang_chestnuttovero"],
+    "thoroughbred_brindle": ["norfolkroadster_piebaldroan", "norfolkroadster_dappledbuckskin"],
+    "thoroughbred_dapplegrey": ["norfolkroadster_speckledgrey", "norfolkroadster_rosegrey"],
+    "thoroughbred_bloodbay": ["norfolkroadster_spottedtricolor", "norfolkroadster_black"],
+    "hungarianhalfbred_flaxenchestnut": ["hungarianhalfbred_liverchestnut"],
+    "turkoman_darkbay": ["turkoman_black", "turkoman_chestnut", "turkoman_perlino"],
+    "appaloosa_leopard": ["appaloosa_blacksnowflake"],
+    "arabian_black": ["arabian_redchestnut"]
+  },
+
+  "biggerHorses": {
+    "Bigger Horses compatible": {
+      "turkoman_silver": "1.1437",
+      "turkoman_gold": "1.1437",
+      "turkoman_darkbay": "1.1437",
+      "missourifoxtrotter_silverdapplepinto": "1.045",
+      "missourifoxtrotter_amberchampagne": "1.045",
+      "mustang_tigerstripedbay": "1.0175",
+      "mustang_grullodun": "1.0175",
+      "mustang_wildbay": "1.0175",
+      "mustang_goldendun": "1.0175",
+      "appaloosa_leopard": "1.03125",
+      "arabian_black": "1.03125"
+    },
+    "Bigger Horses compatible - Shire Size ALT": {
+      "missourifoxtrotter_silverdapplepinto": "1.1437",
+      "missourifoxtrotter_amberchampagne": "1.1437",
+      "appaloosa_leopard": "1.1437"
+    }
+  }
+}
