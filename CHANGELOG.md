@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.1.2
+
+**NEW**
+- You can fork, change and use parts of Fresh Coats now. Credit is appreciated, not required. See `LICENSE.txt`
+- The source is on [GitHub](https://github.com/ktmsft/FreshCoats)
+
+**CHANGED**
+- Every coat number is in `COAT-NUMBERS.md` now
+- No changes to the coats, so no need to update if you're already on 1.1.1
+
 ## 1.1.1
 
 **FIXED**
