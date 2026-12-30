@@ -66,10 +66,10 @@ A coat listed twice has two versions in the game, so both are in.
 | `a_c_horse_dutchwarmblood_sealbrown` | 0 | kladruber white (1) |
 | `a_c_horse_andalusian_perlino` | 0 | kladruber dapplerosegrey (1), kladruber grey (2) |
 | `a_c_horse_andalusian_darkbay` | 0 | kladruber silver (1) |
-| `a_c_horse_mustang_tigerstripedbay` | 0 | gypsycob piebald (1), gypsycob splashedpiebald (2), mustang blackovero (3), mustang blackovero (4) |
-| `a_c_horse_mustang_grullodun` | 0 | gypsycob skewbald (1), mustang buckskin (2), mustang buckskin (3) |
-| `a_c_horse_mustang_wildbay` | 0 | gypsycob splashedbay (1), gypsycob whiteblagdon (2), mustang reddunovero (3), mustang reddunovero (4) |
-| `a_c_horse_mustang_goldendun` | 0-1 | gypsycob palominoblagdon (2), mustang chestnuttovero (3), mustang chestnuttovero (4) |
+| `a_c_horse_mustang_tigerstripedbay` | 0 | mustang blackovero (1), mustang blackovero (2) |
+| `a_c_horse_mustang_grullodun` | 0 | mustang buckskin (1), mustang buckskin (2) |
+| `a_c_horse_mustang_wildbay` | 0 | mustang reddunovero (1), mustang reddunovero (2) |
+| `a_c_horse_mustang_goldendun` | 0-1 | mustang chestnuttovero (2), mustang chestnuttovero (3) |
 | `a_c_horse_thoroughbred_brindle` | 0 | norfolkroadster piebaldroan (1), norfolkroadster dappledbuckskin (2) |
 | `a_c_horse_thoroughbred_dapplegrey` | 0-2 | norfolkroadster speckledgrey (3), norfolkroadster rosegrey (4) |
 | `a_c_horse_thoroughbred_bloodbay` | 0 | norfolkroadster spottedtricolor (1), norfolkroadster black (2) |

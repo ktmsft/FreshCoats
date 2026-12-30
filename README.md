@@ -4,7 +4,7 @@ All Online animal and horse coats in RDR2 story mode, nothing replaced.
 
 **Just want to play with it?** Download it from [Nexus Mods](https://www.nexusmods.com/reddeadredemption2/mods/12384). This page is for people who want to see how it works, change it or keep their own version going.
 
-- 44 Online coats for 14 animals and 46 Online horse coats
+- 44 Online coats for 14 animals and 40 Online horse coats
 - Vanilla coats keep their numbers, Online coats go after them
 - Optional Specials: glowing eyes, spirit animals, wounded and half-eaten looks
 - Every coat number is in [COAT-NUMBERS.md](COAT-NUMBERS.md)

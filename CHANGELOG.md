@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.3
+
+**CHANGED**
+- No more Mustangs that look like Gypsy Cobs. Mustangs keep their own Online coats
+- Coat numbers changed on 4 Mustangs, see `COAT-NUMBERS.md`
+- Use the Bigger Horses file? Update that one too
+
 ## 1.1.2
 
 **NEW**

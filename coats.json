@@ -1,5 +1,5 @@
 {
-  "version": "1.1.2",
+  "version": "1.1.3",
 
   "animals": [
     { "folder": "Alligator", "model": "a_c_alligator_01", "online": "mp_a_c_alligator_01", "fewerPartsOk": true,
@@ -107,10 +107,10 @@
     "dutchwarmblood_sealbrown": ["kladruber_white"],
     "andalusian_perlino": ["kladruber_dapplerosegrey", "kladruber_grey"],
     "andalusian_darkbay": ["kladruber_silver"],
-    "mustang_tigerstripedbay": ["gypsycob_piebald", "gypsycob_splashedpiebald", "mustang_blackovero"],
-    "mustang_grullodun": ["gypsycob_skewbald", "mustang_buckskin"],
-    "mustang_wildbay": ["gypsycob_splashedbay", "gypsycob_whiteblagdon", "mustang_reddunovero"],
-    "mustang_goldendun": ["gypsycob_palominoblagdon", "mustang_chestnuttovero"],
+    "mustang_tigerstripedbay": ["mustang_blackovero"],
+    "mustang_grullodun": ["mustang_buckskin"],
+    "mustang_wildbay": ["mustang_reddunovero"],
+    "mustang_goldendun": ["mustang_chestnuttovero"],
     "thoroughbred_brindle": ["norfolkroadster_piebaldroan", "norfolkroadster_dappledbuckskin"],
     "thoroughbred_dapplegrey": ["norfolkroadster_speckledgrey", "norfolkroadster_rosegrey"],
     "thoroughbred_bloodbay": ["norfolkroadster_spottedtricolor", "norfolkroadster_black"],
